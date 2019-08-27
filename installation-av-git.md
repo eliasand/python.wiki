@@ -20,3 +20,6 @@ nu borde git vara i din PATH men för att vara säker kan du följa dessa instru
 8. Starta powershell (eller starta om det om du hade det igång) som administratör.
 9. Skriv git, du bör få en lista över tillgängliga kommandon för programmet.
 10. Klart
+
+
+om något inte fungerar under installationen förslår jag att följa någons annans instruktion.
